@@ -1,0 +1,102 @@
+{
+ "rows_raw": 26831,
+ "cols_raw": 565,
+ "all_missing_cols": 108,
+ "dup_removed": 217,
+ "rows": 26614,
+ "pos_rate": 0.7628315923949801,
+ "cols_gt50pct_nonnull": 57,
+ "n_features": 28,
+ "neg_age": 1315,
+ "missing_pct": {
+  "Business_Age": 4.9,
+  "Payroll_cost": 26.4,
+  "Public_fees_owed": 27.3,
+  "Total_revenue": 26.0,
+  "Total_receivables": 25.9,
+  "Total_current_liabilities": 25.6,
+  "Total_costs": 25.7,
+  "Total_current_assets": 25.5,
+  "Total_debt": 25.1,
+  "TOTAL_ASSETS": 25.0,
+  "Total_equity": 25.1,
+  "Total_fixed_assets": 25.5,
+  "Accounts_payable": 27.3,
+  "Other_operating_cost": 25.8,
+  "Bank_deposits__cash_and_the_like": 30.7,
+  "Total_financial_revenues": 26.3,
+  "Depreciation_of_fixed_assets_and_intangible_assets": 28.5,
+  "Total_retained_earnings": 28.0,
+  "Cost_of_goods": 30.7,
+  "Tax_payable": 45.4,
+  "Deferred_tax": 63.8,
+  "Total_long_term_debt": 25.6
+ },
+ "rate_by_has_fin": {
+  "0": 0.778,
+  "1": 0.758
+ },
+ "rate_by_vat": {
+  "Ja": 0.695,
+  "Nei": 0.774
+ },
+ "rate_by_emp_quintile": {
+  "(5.999, 9.0]": 0.854,
+  "(9.0, 14.0]": 0.803,
+  "(14.0, 23.0]": 0.759,
+  "(23.0, 47.0]": 0.729,
+  "(47.0, 24342.0]": 0.654
+ },
+ "rate_by_county": {
+  "Agder": {
+   "mean": 0.708,
+   "size": 1368
+  },
+  "Oslo": {
+   "mean": 0.72,
+   "size": 2941
+  },
+  "Rogaland": {
+   "mean": 0.729,
+   "size": 2206
+  },
+  "M\u00f8re og Romsdal": {
+   "mean": 0.748,
+   "size": 1830
+  },
+  "Vestland": {
+   "mean": 0.752,
+   "size": 2314
+  },
+  "Vestfold og Telemark": {
+   "mean": 0.766,
+   "size": 1935
+  },
+  "Innlandet": {
+   "mean": 0.769,
+   "size": 2177
+  },
+  "Viken": {
+   "mean": 0.772,
+   "size": 6082
+  },
+  "Nordland": {
+   "mean": 0.788,
+   "size": 1596
+  },
+  "Tr\u00f8ndelag": {
+   "mean": 0.811,
+   "size": 2337
+  },
+  "Troms og Finnmark": {
+   "mean": 0.813,
+   "size": 1803
+  },
+  "Svalbard": {
+   "mean": 0.88,
+   "size": 25
+  }
+ },
+ "median_employees": 17.0,
+ "median_age": 182.0
+}

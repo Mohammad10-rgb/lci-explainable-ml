@@ -1,0 +1,128 @@
+{
+ "auc_diff": [
+  0.026607479278153823,
+  0.010372608556026567,
+  0.04283485013183895
+ ],
+ "shap_err_max50": 5.9952043329758445e-15,
+ "shap_err_mean30": 1.8170650169698396e-15,
+ "shap_err_median30": 1.7208456881689926e-15,
+ "c1": {
+  "industry": "43",
+  "industry_train_n": 2323,
+  "county": "Tr\u00f8ndelag",
+  "pct": {
+   "Public_fees_owed": 86.3792212672021,
+   "Payroll_cost": 0.0469682025268893,
+   "Cost_of_goods": 0.0469682025268893,
+   "Total_current_assets": 85.15804800150299,
+   "Number_of_Employees": 77.63374195669532
+  },
+  "emp": 43.0,
+  "age": 201.0
+ },
+ "c2": {
+  "industry": "9",
+  "industry_train_n": 36,
+  "county": "Vestland",
+  "pct": {
+   "Public_fees_owed": 93.2976374994129,
+   "Payroll_cost": 95.49574937767132,
+   "Cost_of_goods": 90.04274106429946,
+   "Total_current_assets": 93.25066929688602,
+   "Number_of_Employees": 61.500164388708846
+  },
+  "emp": 24.0,
+  "age": 88.0
+ },
+ "c3": {
+  "industry": "47",
+  "industry_train_n": 2949,
+  "county": "Viken",
+  "pct": {
+   "Public_fees_owed": 90.4513644262834,
+   "Payroll_cost": 90.60635949462214,
+   "Cost_of_goods": 92.55553989948805,
+   "Total_current_assets": 93.25066929688602,
+   "Number_of_Employees": 50.40627495185759
+  },
+  "emp": 18.0,
+  "age": 205.0
+ },
+ "seed_sup": {
+  "c2": {
+   "jaccard3": 0.8,
+   "fid": [
+    0.3381154026007711,
+    0.3499321258499971,
+    0.3275526573606834,
+    0.3280348772438233,
+    0.32252089385812177
+   ],
+   "tops": [
+    [
+     "Business_Age",
+     "County",
+     "Industry_Code"
+    ],
+    [
+     "Business_Age",
+     "County",
+     "Industry_Code"
+    ],
+    [
+     "Business_Age",
+     "County",
+     "Number_of_Employees"
+    ],
+    [
+     "Business_Age",
+     "County",
+     "Industry_Code"
+    ],
+    [
+     "Business_Age",
+     "County",
+     "Industry_Code"
+    ]
+   ]
+  },
+  "c3": {
+   "jaccard3": 0.65,
+   "fid": [
+    0.4070745179706351,
+    0.4079739149251249,
+    0.39841889429479027,
+    0.3929508551712465,
+    0.39014452250713894
+   ],
+   "tops": [
+    [
+     "Number_of_Employees",
+     "Payroll_cost",
+     "Total_current_assets"
+    ],
+    [
+     "IsRegisteredEmploymentregister",
+     "Number_of_Employees",
+     "Total_current_assets"
+    ],
+    [
+     "County",
+     "Number_of_Employees",
+     "Total_current_assets"
+    ],
+    [
+     "Number_of_Employees",
+     "Payroll_cost",
+     "Total_current_assets"
+    ],
+    [
+     "Number_of_Employees",
+     "Payroll_cost",
+     "Total_current_assets"
+    ]
+   ]
+  }
+ }
+}

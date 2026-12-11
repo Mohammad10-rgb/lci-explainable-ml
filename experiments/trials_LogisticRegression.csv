@@ -1,0 +1,6 @@
+model,params,cv_auc,cv_std,note
+LogisticRegression,"{""C"": 0.001}",0.6043211336983212,0.008553173311131701,grid
+LogisticRegression,"{""C"": 0.01}",0.616677343023933,0.006749648780554627,grid
+LogisticRegression,"{""C"": 0.1}",0.6207619713092306,0.005221373100163236,grid
+LogisticRegression,"{""C"": 1}",0.6203118160293848,0.0051191870898841816,grid
+LogisticRegression,"{""C"": 10}",0.6202979831401532,0.005041384392123339,grid

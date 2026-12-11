@@ -1,0 +1,75 @@
+{
+  "observation_test_row": 2315,
+  "seeds": [
+    1,
+    7,
+    42,
+    123,
+    2024
+  ],
+  "fidelity_by_seed": [
+    0.5016367749586566,
+    0.4979388710583894,
+    0.48728383209275483,
+    0.4854929111256213,
+    0.47965284374597184
+  ],
+  "top5_by_seed": [
+    [
+      "Industry_Code",
+      "County",
+      "Cost_of_goods",
+      "Payroll_cost",
+      "Number_of_Employees"
+    ],
+    [
+      "Industry_Code",
+      "County",
+      "Cost_of_goods",
+      "Payroll_cost",
+      "Number_of_Employees"
+    ],
+    [
+      "Industry_Code",
+      "County",
+      "Cost_of_goods",
+      "Payroll_cost",
+      "Number_of_Employees"
+    ],
+    [
+      "Industry_Code",
+      "County",
+      "Cost_of_goods",
+      "Payroll_cost",
+      "Number_of_Employees"
+    ],
+    [
+      "Industry_Code",
+      "County",
+      "Cost_of_goods",
+      "Payroll_cost",
+      "Number_of_Employees"
+    ]
+  ],
+  "mean_pairwise_jaccard_top3": 1.0,
+  "mean_pairwise_jaccard_top5": 1.0,
+  "mean_pairwise_spearman_abs_contrib": 0.9351395730706076,
+  "mean_sign_consistency_all_features": 0.942857142857143,
+  "top3_frequency": {
+    "Industry_Code": 5,
+    "County": 5,
+    "Cost_of_goods": 5
+  },
+  "shap_top3": [
+    "Industry_Code",
+    "Cost_of_goods",
+    "County"
+  ],
+  "agreement_with_shap_top3_by_seed": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "Case 1: high fidelity + strong agreement": {
+    "k": 26,
+    "test_row": 2315,
+    "fidelity": 0.48728383209275483,
+    "gap": 0.7400482923989116,
+    "agree": 1.0,
+    "directional": 1.0,
+    "prob": 0.6001069338438687,
+    "actual": 0,
+    "top3_shap": [
+      "Industry_Code",
+      "Cost_of_goods",
+      "County"
+    ],
+    "top3_lime": [
+      "Industry_Code",
+      "County",
+      "Cost_of_goods"
+    ],
+    "shared": [
+      "Industry_Code",
+      "County",
+      "Cost_of_goods"
+    ],
+    "n_cat_in_top3": 4,
+    "max_abs_spearman_between_financial_top_features": NaN,
+    "has_fin": 1,
+    "shap_top": [
+      [
+        "Industry_Code",
+        -0.29715266126439316
+      ],
+      [
+        "Cost_of_goods",
+        -0.21431653586838223
+      ],
+      [
+        "County",
+        0.14043845453389545
+      ],
+      [
+        "Total_costs",
+        -0.13929439604988503
+      ],
+      [
+        "Public_fees_owed",
+        -0.1353133262789079
+      ]
+    ],
+    "lime_top": [
+      [
+        "Industry_Code",
+        -0.23547269772484317
+      ],
+      [
+        "County",
+        0.10906152743523824
+      ],
+      [
+        "Cost_of_goods",
+        -0.08273380935395395
+      ],
+      [
+        "Payroll_cost",
+        0.06350045304284477
+      ],
+      [
+        "Number_of_Employees",
+        0.05171352922675931
+      ]
+    ],
+    "sum_abs_shap": 1.5929793396672274,
+    "sum_abs_lime": 0.7340104483026404
+  },
+  "Case 2: low LIME fidelity": {
+    "k": 12,
+    "test_row": 2285,
+    "fidelity": 0.3275526573606834,
+    "gap": 0.09181355986218742,
+    "agree": 0.0,
+    "directional": NaN,
+    "prob": 0.7383499286517946,
+    "actual": 1,
+    "top3_shap": [
+      "Public_fees_owed",
+      "Industry_Code",
+      "Payroll_cost"
+    ],
+    "top3_lime": [
+      "County",
+      "Business_Age",
+      "Number_of_Employees"
+    ],
+    "shared": [],
+    "n_cat_in_top3": 2,
+    "max_abs_spearman_between_financial_top_features": 0.9048986253595245,
+    "has_fin": 1,
+    "shap_top": [
+      [
+        "Public_fees_owed",
+        -0.26524660824220253
+      ],
+      [
+        "Industry_Code",
+        0.20931690273897507
+      ],
+      [
+        "Payroll_cost",
+        -0.06435704445830617
+      ],
+      [
+        "Total_financial_revenues",
+        -0.053633803075974165
+      ],
+      [
+        "Business_Age",
+        0.04558897443470925
+      ]
+    ],
+    "lime_top": [
+      [
+        "County",
+        -0.07337881889679017
+      ],
+      [
+        "Business_Age",
+        -0.05279945450884381
+      ],
+      [
+        "Number_of_Employees",
+        0.043586630596514804
+      ],
+      [
+        "Total_current_assets",
+        -0.030616508124963707
+      ],
+      [
+        "IsRegisteredEmploymentregister",
+        0.022256430632309473
+      ]
+    ],
+    "sum_abs_shap": 0.9685666302810283,
+    "sum_abs_lime": 0.4200569175141416
+  },
+  "Case 3: substantial disagreement": {
+    "k": 5,
+    "test_row": 5163,
+    "fidelity": 0.39841889429479027,
+    "gap": 0.06641074905914479,
+    "agree": 0.0,
+    "directional": NaN,
+    "prob": 0.7589708951618716,
+    "actual": 1,
+    "top3_shap": [
+      "Public_fees_owed",
+      "Payroll_cost",
+      "Industry_Code"
+    ],
+    "top3_lime": [
+      "Number_of_Employees",
+      "County",
+      "Total_current_assets"
+    ],
+    "shared": [],
+    "n_cat_in_top3": 2,
+    "max_abs_spearman_between_financial_top_features": 0.9048986253595245,
+    "has_fin": 1,
+    "shap_top": [
+      [
+        "Public_fees_owed",
+        -0.12424831972719556
+      ],
+      [
+        "Payroll_cost",
+        -0.06423144987055587
+      ],
+      [
+        "Industry_Code",
+        0.05211514147646156
+      ],
+      [
+        "Total_current_liabilities",
+        0.0496186537419698
+      ],
+      [
+        "Total_long_term_debt",
+        0.03489791674318812
+      ]
+    ],
+    "lime_top": [
+      [
+        "Number_of_Employees",
+        0.08451626038057118
+      ],
+      [
+        "County",
+        0.03530299947534368
+      ],
+      [
+        "Total_current_assets",
+        -0.03367302101983862
+      ],
+      [
+        "IsRegisteredEmploymentregister",
+        0.023528700968571566
+      ],
+      [
+        "Cost_of_goods",
+        0.02226567203919986
+      ]
+    ],
+    "sum_abs_shap": 0.6033072623096645,
+    "sum_abs_lime": 0.3474935506448678
+  }
+}

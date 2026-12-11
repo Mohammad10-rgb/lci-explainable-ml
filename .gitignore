@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+data/LCI_DATASET.csv
+.DS_Store
